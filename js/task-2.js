@@ -24,3 +24,18 @@ const images = [
     alt: "Lighthouse Coast Sea",
   }
 ];
+
+
+const galleryContainer = document.querySelector(".gallery");
+
+images.forEach((image) => {
+  const listItem = document.createElement("li");
+  const imgElement = document.createElement("img");
+  imgElement.src = image.url;
+  imgElement.alt = image.alt;
+
+  listItem.classList.add("gallery-item");
+
+  listItem.append(imgElement);
+  galleryContainer.append(listItem);
+});
