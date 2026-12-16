@@ -28,6 +28,8 @@ const images = [
 
 const galleryContainer = document.querySelector(".gallery");
 
+const galleryFragment = document.createDocumentFragment();
+
 images.forEach((image) => {
   const listItem = document.createElement("li");
   const imgElement = document.createElement("img");
@@ -37,5 +39,7 @@ images.forEach((image) => {
   listItem.classList.add("gallery-item");
 
   listItem.append(imgElement);
-  galleryContainer.append(listItem);
+  galleryFragment.append(listItem);
 });
+
+galleryContainer.append(galleryFragment);
